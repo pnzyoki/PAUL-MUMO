@@ -772,6 +772,10 @@ section {
   grid-column: span 2;
 }
 
+.projects-bento .project-card:last-child:nth-child(even) {
+  grid-column: span 2;
+}
+
 .project-featured .project-card-bg {
   filter: blur(6px);
 }
@@ -868,7 +872,8 @@ section {
 
 @media (max-width: 768px) {
   .projects-bento { grid-template-columns: 1fr; }
-  .project-featured { grid-column: span 1; }
+  .project-featured,
+  .projects-bento .project-card:last-child:nth-child(even) { grid-column: span 1; }
 }
 
 /* ==============================
